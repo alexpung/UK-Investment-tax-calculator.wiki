@@ -1,0 +1,2 @@
+* For Interactive Brokers XML company region detection is done by ISIN first two letters. It is matched against the HMRC list of regions in the help sheet.
+* It is possible that the ISIN is outdated due to old statements or the region doesn't exist in the HMRC list. In this case you would get a warning and it would be listed as unknown region.
