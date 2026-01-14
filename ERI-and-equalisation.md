@@ -1,0 +1,1 @@
+Bed and breakfast exception is not handled. If you dispose a UK reporting fund before the end of a reporting period and buy it back after the period within 30 days, you are treated as if you are holding those units though the end of the reporting period. This is not handled by the software and you will need to make a manual adjustment.
