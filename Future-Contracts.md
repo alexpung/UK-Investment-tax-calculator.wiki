@@ -4,7 +4,7 @@
   * Short and long contracts are treated as two distinct instruments, with short contracts prefixed with 'Short'. Matching follows the same methodology as share matching.
 
 * Settlement is not supported.
-* The acquisition cost consists only of the transaction cost. No money changes hands when acquiring a position. There is no money changing hand when you acquire the position.
+* The acquisition cost consists only of the transaction cost. No money changes hands when acquiring a position.
   * Contract value is tracked for each trade and in section 104 pool. The difference in contract value is used to compute profit/loss.
   * In case of profit the profit is added to disposal proceeds. In case of loss the loss is added to allowable cost.
 * The FX rate for transaction costs is based on the day they are accrued.
